@@ -18,10 +18,10 @@ const projects = [
   },
   {
     icon: <Cloud className="w-6 h-6 text-[oklch(0.75_0.15_220)]" />,
-    title: "Cloudburst Prediction",
+    title: "SnapStudy",
     badge: null,
-    desc: "Deep learning-based prediction system. Hybrid CNN-LSTM model for cloudburst classification using multi-source satellite data.",
-    tags: ["Python", "TensorFlow", "Keras", "Pandas"],
+    desc: "Converts lecture screenshots into structured study materials using OCR and AI. Generates summaries, flashcards, exam questions, and downloadable PDFs.",
+    tags: ["Flask", "Tesseract OCR", "React", "Gemini AI"],
   },
 ];
 
